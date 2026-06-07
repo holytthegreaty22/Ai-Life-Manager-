@@ -1,0 +1,6 @@
+{
+  "name": "AI Life Manager Sandbox",
+  "description": "An interactive, high-fidelity mobile app prototype and companion builder guide for an AI Life Manager, demonstrating Frictionless Capture (Voice-to-Task), Energy Scheduling, and Anti-Procrastination nudges with real Gemini power.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
